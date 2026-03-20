@@ -1,0 +1,289 @@
+================================================================
+STEP-BY-STEP GUIDE
+Upload LWC Library to GitHub + Add to LinkedIn & Naukri
+================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PART 1 — UPLOAD TO GITHUB (15 minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1 — Extract the ZIP file you downloaded
+--------------------------------------------
+1. Find the ZIP file: lwc-component-library.zip
+2. Right click → Extract All (Windows) or double click (Mac)
+3. You will see a folder called "lwc-component-library"
+   Inside it:
+   ├── README.md
+   ├── sfdx-project.json
+   └── force-app/
+       └── main/default/
+           ├── lwc/
+           │   ├── customToast/
+           │   ├── searchBar/
+           │   ├── sortableTable/
+           │   ├── recordPicker/
+           │   ├── progressBar/
+           │   └── confirmModal/
+           └── classes/
+               ├── AccountSearchController.cls
+               └── RecordPickerController.cls
+
+
+STEP 2 — Create a new GitHub repository
+----------------------------------------
+1. Go to https://github.com and log in as Mandar2307
+2. Click the "+" icon (top right) → "New repository"
+3. Fill in:
+   Repository name:  lwc-component-library
+   Description:      6 reusable Salesforce Lightning Web Components
+   Visibility:       ✅ Public
+   ✅ Check "Add a README file"  ← UNCHECK THIS — we have our own
+4. Click "Create repository"
+
+
+STEP 3 — Upload all files
+--------------------------
+METHOD A — Easy upload (no Git required):
+
+1. On your new repo page, click "Add file" → "Upload files"
+2. Open your extracted folder in File Explorer / Finder
+3. Select ALL files and folders inside "lwc-component-library"
+   (Select: README.md + sfdx-project.json + force-app folder)
+4. DRAG AND DROP them into the GitHub upload area
+5. Wait for all files to upload (you will see a list appear)
+6. Scroll down → type commit message: "Add LWC component library"
+7. Click "Commit changes"
+
+METHOD B — Using Git (if you have Git installed):
+
+Open Terminal / Command Prompt and run:
+
+  cd Desktop
+  cd lwc-component-library
+  git init
+  git add .
+  git commit -m "Add LWC component library"
+  git branch -M main
+  git remote add origin https://github.com/Mandar2307/lwc-component-library.git
+  git push -u origin main
+
+
+STEP 4 — Verify upload
+------------------------
+1. Go to: https://github.com/Mandar2307/lwc-component-library
+2. You should see:
+   ✅ README.md showing nicely at the bottom
+   ✅ force-app/ folder
+   ✅ sfdx-project.json
+   ✅ Your name and description at the top
+
+Your public GitHub link is now:
+👉 https://github.com/Mandar2307/lwc-component-library
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PART 2 — ADD TO LINKEDIN (10 minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+METHOD 1 — Add to Featured Section (MOST VISIBLE — do this first)
+------------------------------------------------------------------
+Featured section appears at the TOP of your profile.
+Recruiters see it before anything else.
+
+1. Go to: https://linkedin.com → Your profile
+2. Click "Add profile section" → "Recommended" → "Add featured"
+   OR scroll to the Featured section → click "+" icon
+3. Click "Add a link"
+4. Paste this URL:
+   https://github.com/Mandar2307/lwc-component-library
+5. LinkedIn will auto-fetch a preview. Fill in:
+
+   Title:    LWC Reusable Component Library — Salesforce
+   Description (copy-paste this):
+   ──────────────────────────────────────────────────────
+   6 production-ready Lightning Web Components built for
+   reusability across Salesforce implementations.
+   Includes: Custom Toast, Search with Debounce, Sortable
+   Table, Record Picker, Progress Bar & Confirm Modal.
+   Tech: LWC · Apex · @api · CustomEvent · SOSL · SOQL
+   ──────────────────────────────────────────────────────
+6. Click "Save"
+
+✅ Now your GitHub project appears as a card at the top of
+   your LinkedIn profile — with a clickable preview link.
+
+
+METHOD 2 — Add to Projects Section
+-------------------------------------
+LinkedIn has a dedicated Projects section for portfolio work.
+
+1. Go to your LinkedIn profile
+2. Click "Add profile section" → "Additional" → "Add projects"
+   OR scroll down → look for "Projects" section → click "+"
+3. Fill in:
+
+   Project name:
+   LWC Reusable Component Library — Salesforce Developer
+
+   Description (copy-paste this):
+   ──────────────────────────────────────────────────────
+   Built 6 fully reusable Lightning Web Components for
+   Salesforce as personal portfolio projects:
+
+   1. Custom Toast Notification — success/error/warning alerts
+      with auto-dismiss and stacking support
+   2. Search Bar with Debounce — live search using 300ms
+      debounce pattern to save governor limit SOQL calls
+   3. Sortable Data Table — click-to-sort columns with
+      Previous/Next pagination, works with any data array
+   4. Record Picker / Custom Lookup — type-to-search any
+      Salesforce object using SOSL, fires CustomEvent to parent
+   5. Progress Bar / Step Indicator — multi-step form tracker
+      with computed getters and conditional CSS
+   6. Confirm Modal Dialog — reusable popup for destructive
+      actions with aria-modal accessibility support
+
+   Skills demonstrated: LWC lifecycle, @api, @track, @wire,
+   CustomEvent, debounce, imperative Apex, getter/setter,
+   conditional rendering, CSS animations, SOSL queries.
+   ──────────────────────────────────────────────────────
+
+   Project URL:
+   https://github.com/Mandar2307/lwc-component-library
+
+   Start date: (this month and year)
+   End date:   Leave blank (ongoing)
+
+   Skills: Add these one by one →
+   Lightning Web Components, Apex, Salesforce, JavaScript,
+   SOQL, CSS, Git
+
+4. Click "Save"
+
+
+METHOD 3 — Add Under Your Current Job (Dean Infotech)
+------------------------------------------------------
+This shows the project as part of your work experience.
+
+1. Go to your LinkedIn profile
+2. Find Dean Infotech Pvt. Ltd. under Experience
+3. Click the pencil ✏️ icon to edit
+4. Scroll down to "Media" section at the bottom
+5. Click "Add media" → "Add a link"
+6. Paste: https://github.com/Mandar2307/lwc-component-library
+7. Title: LWC Component Library (Personal Project)
+8. Click "Apply" then "Save"
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PART 3 — ADD TO NAUKRI (5 minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1 — Go to Projects Section
+---------------------------------
+1. Login to naukri.com
+2. Click your profile icon (top right) → "View & Update Profile"
+3. Scroll down to "Projects" section
+4. Click "Add Project" button
+
+
+STEP 2 — Fill in project details
+----------------------------------
+Copy-paste these values:
+
+Project Title:
+  LWC Reusable Component Library — Salesforce
+
+Client / Project in:
+  Personal Project / Self-Initiated
+
+Role:
+  Salesforce Developer (LWC)
+
+Duration:
+  (this month/year) → Till Date
+
+Project Description (copy-paste — under 800 chars):
+  ──────────────────────────────────────────────────
+  Built 6 production-ready reusable Lightning Web
+  Components for Salesforce as a portfolio project.
+  Components include: Custom Toast Notification,
+  Search Bar with 300ms Debounce, Sortable Data Table
+  with Pagination, Custom Record Picker using SOSL,
+  Multi-Step Progress Bar, and Confirmation Modal.
+  Demonstrates @api, @track, CustomEvent, debounce
+  pattern, imperative Apex, getters/setters, SOSL,
+  conditional rendering, and CSS animations.
+  Fully deployable via Salesforce CLI to any org.
+  ──────────────────────────────────────────────────
+
+Project Site / URL:
+  https://github.com/Mandar2307/lwc-component-library
+
+Technologies Used (add each one):
+  Lightning Web Components, Apex, JavaScript, SOQL,
+  SOSL, CSS, Salesforce CLI, Git, GitHub
+
+5. Click "Save"
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PART 4 — ADD TO YOUR PORTFOLIO WEBSITE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+In your portfolio at mandar2307.github.io, the Projects section
+already shows your work projects. To add this personal project:
+
+1. Download your portfolio.html from GitHub
+2. Find the projects-grid section
+3. Add this new card before the closing </div>:
+
+<div class="project-card">
+  <div class="project-domain">Personal Project · LWC</div>
+  <div class="project-name">LWC Component Library</div>
+  <div class="project-desc">6 reusable Lightning Web Components
+  — Toast, Search with Debounce, Sortable Table, Record Picker,
+  Progress Bar, and Confirm Modal. Fully deployable via SFDX.</div>
+  <div class="project-tech">
+    <span class="tech-tag">LWC</span>
+    <span class="tech-tag">Apex</span>
+    <span class="tech-tag">SOSL</span>
+    <span class="tech-tag">CustomEvent</span>
+    <span class="tech-tag">GitHub</span>
+  </div>
+  <a href="https://github.com/Mandar2307/lwc-component-library"
+     target="_blank"
+     style="display:inline-block;margin-top:1rem;font-size:0.8rem;
+     color:var(--accent)">View on GitHub →</a>
+</div>
+
+4. Save and re-upload index.html to your GitHub Pages repo
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUICK CHECKLIST — Tick each one when done
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GitHub:
+[ ] Extracted ZIP folder
+[ ] Created repo: lwc-component-library (Public)
+[ ] Uploaded all files
+[ ] Verified README shows correctly
+
+LinkedIn:
+[ ] Added to Featured Section (most important)
+[ ] Added to Projects Section
+[ ] Added under Dean Infotech Experience (optional)
+
+Naukri:
+[ ] Added to Projects with GitHub URL
+
+Portfolio:
+[ ] Added new project card to portfolio.html
+[ ] Re-uploaded index.html to GitHub Pages
+
+================================================================
+TOTAL TIME: ~30 minutes for everything
+Your GitHub URL: https://github.com/Mandar2307/lwc-component-library
+================================================================
